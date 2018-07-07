@@ -1,8 +1,8 @@
 ## for Users:
 1) Please make sure you have at least 1 recent backup of your `wallet.dat` handy, and that the previous SHIELD v2 client is closed.
-2) Download the relevant [SHIELD v3 binary](https://github.com/ShieldCoin/SHIELD/releases/tag/stable) for your OS.
+2) Download the relevant [SHIELD v3 binary](https://github.com/ShieldCoin/SHIELD/releases/tag/stable) for your OS and extract it with [7zip](http://www.7-zip.org/download.html).
 3) If you have used Tor nodes with your QT wallet, you will need to change your `SHIELD.conf` file and change the `tor=` line to `onion=`.
-4) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
+4) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) with [7zip](http://www.7-zip.org/download.html) to synchronise your wallet faster.
 5) Open the QT binary and wait for the headers and blocks to sync automatically.
 
 ## for Exchanges:
