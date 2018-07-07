@@ -1,8 +1,8 @@
 ## for Users:
 1) Please make sure you have at least 1 recent backup of your `wallet.dat` handy, and that the previous SHIELD v2 client is closed.
-2) Download the relevant SHIELD v3 binary for your OS from here: LINK
+2) Download the relevant [SHIELD v3 binary](https://github.com/ShieldCoin/SHIELD/releases/tag/LTS) for your OS.
 3) If you have used Tor nodes with your QT wallet, you will need to change your `SHIELD.conf` file and change the `tor=` line to `onion=`.
-4) (Optional): Download and extract the bootstrap blockchain to synchronise your wallet faster: LINK
+4) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
 5) Open the QT binary and wait for the headers and blocks to sync automatically.
 
 ## for Exchanges:
@@ -15,11 +15,11 @@
    >[Mac] --- `/Library/Application Support/SHIELD`
 
 2) Clear the contents of the data directory except for `SHIELD.conf` and `wallet.dat`.
-3) Download the source code here: LINK and compile, or download the relevant SHIELD v3 binary for your OS from here: LINK
+3) Download the [source code](https://github.com/ShieldCoin/SHIELD) and compile, or download the relevant [SHIELD v3 binary](https://github.com/ShieldCoin/SHIELD/releases/tag/LTS) for your OS.
 4) Change any `tor=` lines in `SHIELD.conf` to `onion=`.
 5) [Optional]: To create standard “S”-prefix addresses, add the line `addresstype=legacy` to the `SHIELD.conf` file. Script “E”-prefix addresses are otherwise the default.
 6) [Optional]: To call certain “legacy” rpc functions, you may need to add the line `deprecatedrpc=accounts` to the `SHIELD.conf`
-7) (Optional): Download and extract the bootstrap blockchain to synchronise your wallet faster: LINK
+7) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
 8) Open the binary and wait for the headers and blocks to sync automatically.
 
 ## for Pools:
@@ -32,10 +32,10 @@
    >[Mac] --- `/Library/Application Support/SHIELD`
 
 2) Clear the contents of the data directory/directories except for `SHIELD.conf` and `wallet.dat`.
-3) Download the source code here: LINK and compile, or download the relevant SHIELD v3 binary for your OS from here: LINK
+3) Download the [source code](https://github.com/ShieldCoin/SHIELD) and compile, or download the relevant [SHIELD v3 binary](https://github.com/ShieldCoin/SHIELD/releases/tag/LTS) for your OS.
 4) Change any `tor=` lines in `SHIELD.conf` to `onion=`.
 5) For YiiMP pools that are not on the very latest source code, the line `addresstype=legacy` is required in the `SHIELD.conf` file, otherwise mined funds may be lost! (This may also apply to non-YiiMP pools, but is likely YiiMP-specific.)
 6) YiiMP pools require the line `deprecatedrpc=accounts` in the `SHIELD.conf` file for normal functions. (This may also apply to non-YiiMP pools.)
 7) YiiMP pools that hosted the v2 client required `Daemon > RPC type` to be set to “PoS”. This setting needs to be changed to “PoW” for SHIELD v3. (This may also apply to non-YiiMP pools.)
-8) (Optional): Download and extract the bootstrap blockchain to synchronise your wallet faster: LINK
+8) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
 9) Open the binary/binaries and wait for the headers and blocks to sync automatically.
