@@ -17,10 +17,11 @@
 2) Clear the contents of the data directory except for `SHIELD.conf` and `wallet.dat`.
 3) Download the [source code](https://github.com/ShieldCoin/SHIELD) and compile, or download the relevant [SHIELD v3 binary](https://github.com/ShieldCoin/SHIELD/releases/tag/stable) ([beta](https://github.com/ShieldCoin/SHIELD/releases/tag/v3.0-beta)) for your OS.
 4) Change any `tor=` lines in `SHIELD.conf` to `onion=`.
-5) [Optional]: To create standard “S”-prefix addresses, add the line `addresstype=legacy` to the `SHIELD.conf` file. Script “E”-prefix addresses are otherwise the default.
-6) [Optional]: To call certain “legacy” rpc functions, you may need to add the line `deprecatedrpc=accounts` to the `SHIELD.conf`
-7) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
-8) Open the binary and wait for the headers and blocks to sync automatically.
+5) Remove any `gen=` lines from `SHIELD.conf`.
+6) [Optional]: To create standard “S”-prefix addresses, add the line `addresstype=legacy` to the `SHIELD.conf` file. Script “E”-prefix addresses are otherwise the default.
+7) [Optional]: To call certain “legacy” rpc functions, you may need to add the line `deprecatedrpc=accounts` to the `SHIELD.conf`
+8) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
+9) Open the binary and wait for the headers and blocks to sync automatically.
 
 ## for Pools:
 1) Backup the `wallet.dat` and the `SHIELD.conf` from the data directory (the default locations are the following but pools that host multiple SHIELD algorithms would have custom paths):
