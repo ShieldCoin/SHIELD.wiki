@@ -39,5 +39,6 @@
 6) **For YiiMP pools that are not on the very latest source code, the line `addresstype=legacy` is required in the `SHIELD.conf` file, otherwise mined funds may be lost!** (This may also apply to non-YiiMP pools, but is likely YiiMP-specific.)
 7) **YiiMP pools require the line `deprecatedrpc=accounts` in the `SHIELD.conf` file for normal functions.** (This may also apply to non-YiiMP pools.)
 8) YiiMP pools that hosted the v2 client required `Daemon > RPC type` to be set to “PoS”. **This setting needs to be changed to “PoW”** for SHIELD v3. (This may also apply to non-YiiMP pools.)
-9) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
-10) Open the binary/binaries and wait for the headers and blocks to sync automatically.
+9) **YiiMP pools should have `Settings > Has getinfo` and `Settings > Use segwit` checked.**
+10) (Optional): Download and extract the [bootstrap](https://github.com/ShieldCoin/SHIELD/releases/tag/bootstrap) to synchronise your wallet faster.
+11) Open the binary/binaries and wait for the headers and blocks to sync automatically.
