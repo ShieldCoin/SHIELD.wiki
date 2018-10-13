@@ -95,7 +95,7 @@ Electrum -> `Core`:
 >>>
 1. Download the Core wallet [here](https://github.com/ShieldCoin/SHIELD/releases/tag/stable).
 2. Run the Core wallet, and [generate a receive address](The-SHIELD-Core-Wallet#receive-shield). You don't need to wait for sync to complete before doing this.
-3. [Send](electrumwallet.md#send-from-electrum) your SHIELD from the Electrum wallet to your Core wallet receive address.
+3. [Send](#send-from-electrum) your SHIELD from the Electrum wallet to your Core wallet receive address.
 4. If your Core wallet has not synced yet, you'll need to wait before your coins will be visible in your wallet. You can search for your transaction ID or Core wallet address on the [SHIELD Explorer](https://explorer.shieldx.sh/) to check the status of your transaction.
 >>>
 
