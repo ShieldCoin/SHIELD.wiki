@@ -11,7 +11,7 @@
 
 <h2>Send SHIELD</h2>
 
-![](https://i.imgur.com/ccyV0W5.png)
+![](https://i.imgur.com/jtPNIUC.png)
 
 
 To send SHIELD using the Core wallet, please choose the `Send` tab in the wallet, as shown above.
@@ -25,7 +25,7 @@ To send SHIELD using the Core wallet, please choose the `Send` tab in the wallet
 
 <h2>Receive SHIELD</h2>
 
-![](https://i.imgur.com/5S0EOhp.png)
+![](https://i.imgur.com/LToxHG2.png)
 
 You can receive SHIELD with the Core wallet in a few ways. You can give people your address directly, or you can make a QR code or URI link that others can use.
 
@@ -53,7 +53,7 @@ If you want to see all the receive addresses you've generated in the past, pleas
 
 <h2>Wallet Backup</h2>
 
-![](https://i.imgur.com/HrtMkYB.png)
+![](https://i.imgur.com/8KiTXCv.png)
 
 **Keeping a backup of your wallet is very important!**
 
